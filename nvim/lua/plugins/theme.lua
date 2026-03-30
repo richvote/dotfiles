@@ -1,0 +1,1 @@
+/home/richvote/.config/omarchy/current/theme/neovim.lua
